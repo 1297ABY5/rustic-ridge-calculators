@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Construction BOQ Markup &amp; Contingency Calculator | Rustic Ridge</title>
+<meta name="description" content="Free BOQ calculator: build up materials, labour, subcontract and plant costs, add contingency, overheads, markup or margin and tax, and export a priced BOQ to CSV.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://1297aby5.github.io/rustic-ridge-calculators/construction-boq/">
+<meta name="theme-color" content="#1e4a38">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rustic Ridge Free Calculators">
+<meta property="og:title" content="Construction BOQ Markup &amp; Contingency Calculator | Rustic Ridge">
+<meta property="og:description" content="Free BOQ calculator: build up materials, labour, subcontract and plant costs, add contingency, overheads, markup or margin and tax, and export a priced BOQ to CSV.">
+<meta property="og:url" content="https://1297aby5.github.io/rustic-ridge-calculators/construction-boq/">
+<meta property="og:image" content="https://1297aby5.github.io/rustic-ridge-calculators/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rustic Ridge free business calculators">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Construction BOQ Markup &amp; Contingency Calculator | Rustic Ridge">
+<meta name="twitter:description" content="Free BOQ calculator: build up materials, labour, subcontract and plant costs, add contingency, overheads, markup or margin and tax, and export a priced BOQ to CSV.">
+<meta name="twitter:image" content="https://1297aby5.github.io/rustic-ridge-calculators/assets/og-image.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "@id": "https://1297aby5.github.io/rustic-ridge-calculators/construction-boq/#app",
+   "name": "Construction & Project BOQ Markup & Contingency Calculator",
+   "url": "https://1297aby5.github.io/rustic-ridge-calculators/construction-boq/",
+   "description": "Free BOQ calculator: build up materials, labour, subcontract and plant costs, add contingency, overheads, markup or margin and tax, and export a priced BOQ to CSV.",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Any (web browser)",
+   "browserRequirements": "Requires JavaScript",
+   "isAccessibleForFree": true,
+   "inLanguage": "en",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Rustic Ridge",
+    "url": "https://rusticridge.gumroad.com"
+   },
+   "featureList": [
+    "Line-item BOQ cost build-up",
+    "Contingency and overheads",
+    "Markup on cost or margin on price",
+    "Discount and tax",
+    "CSV export",
+    "Shareable link"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Free calculators",
+     "item": "https://1297aby5.github.io/rustic-ridge-calculators/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Construction & Project BOQ Markup & Contingency Calculator",
+     "item": "https://1297aby5.github.io/rustic-ridge-calculators/construction-boq/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the difference between markup and margin?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Markup is profit as a percentage of cost: price = cost &times; (1 + markup). Margin is profit as a percentage of the selling price: price = cost &divide; (1 &minus; margin). A 25% markup equals a 20% margin."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is contingency applied in this BOQ calculator?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Contingency is a percentage of direct cost. Overheads are then applied to direct cost plus contingency, and profit is applied to the total cost including contingency and overheads."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What contingency percentage should I use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no universal figure. Contingency depends on design completeness, site conditions, price volatility and contract terms; early-stage estimates usually carry more than fully designed projects. Set it from your own risk review."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How are unit costs built up?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each BOQ item has a quantity and per-unit costs for materials, labour, subcontract and plant. Unit cost = materials + labour + subcontract + plant, and the item amount = quantity &times; unit cost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I export the priced BOQ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Export CSV downloads every item with its unit cost, direct cost, and selling rate and amount (each item's share of the selling price before tax, allocated in proportion to direct cost), plus the summary build-up."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is tax or VAT included by default?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Tax defaults to 0% so the calculator works globally; enter the rate that applies to your project if needed."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I share a priced BOQ with a colleague?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Copy shareable link encodes all items and percentages in the URL."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="../"><span class="mark" aria-hidden="true">RR</span><span><span class="name">Rustic Ridge</span><span class="tag">Free calculators</span></span></a>
+  <nav class="nav" aria-label="Calculators">
+    <a href="../saas-runway/">SaaS Runway</a>
+    <a href="../str-roi/">STR ROI</a>
+    <a href="../construction-boq/" aria-current="page">BOQ Markup</a>
+    <a href="../agency-retainer/">Agency Retainer</a>
+  </nav>
+</div></header>
+<main id="main"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../">Free calculators</a> &rsaquo; Construction BOQ</nav>
+<div class="hero" style="padding-top:1rem"><p class="eyebrow">For contractors, fit-out firms &amp; quantity surveyors</p>
+<h1>Construction &amp; Project BOQ Markup &amp; Contingency Calculator</h1>
+<p class="lead">Build up BOQ item costs, add contingency and overheads, apply markup or target margin, and see the selling price, profit and achieved margin. Export the priced BOQ to CSV.</p></div>
+
+<section data-calc="boq" aria-label="Construction BOQ calculator">
+<form novalidate autocomplete="off">
+<div class="panel">
+  <div class="panel-head"><h2>Bill of quantities</h2><span class="hint" style="color:var(--muted);font-size:.85rem">Per-unit costs</span></div>
+  <div class="panel-body">
+    <div class="toolbar"><div class="field"><label for="currency">Currency</label><div class="input-wrap"><select id="currency" name="cur"><option value="USD" selected>USD &mdash; US dollar ($)</option><option value="EUR">EUR &mdash; Euro (&euro;)</option><option value="GBP">GBP &mdash; British pound (&pound;)</option><option value="CAD">CAD &mdash; Canadian dollar (CA$)</option><option value="AUD">AUD &mdash; Australian dollar (A$)</option><option value="CHF">CHF &mdash; Swiss franc</option><option value="SGD">SGD &mdash; Singapore dollar (S$)</option><option value="JPY">JPY &mdash; Japanese yen (&yen;)</option></select></div><p class="hint">Display only; no conversion is applied.</p></div></div>
+    <div class="table-scroll"><table class="boq">
+      <thead><tr><th scope="col">Description</th><th scope="col">Unit</th><th scope="col">Qty</th><th scope="col">Materials</th><th scope="col">Labour</th><th scope="col">Subcontract</th><th scope="col">Plant</th><th scope="col">Direct cost</th><th scope="col"><span class="sr-only">Remove</span></th></tr></thead>
+      <tbody id="boq-rows"></tbody>
+    </table></div>
+    <div class="row-actions"><button type="button" class="btn small secondary" id="add-row">+ Add item</button></div>
+    <p class="hint" style="color:var(--muted);font-size:.85rem">Sample items are illustrative only. Replace them with your own quantities and rates.</p>
+  </div>
+</div>
+<div class="calc" style="margin-top:1.25rem">
+<div class="panel">
+  <div class="panel-head"><h2>Markups &amp; pricing</h2></div>
+  <div class="panel-body">
+    <div class="grid2">
+      <div class="field"><label for="contingency">Contingency</label><div class="input-wrap"><input type="number" id="contingency" data-key="contingency" value="5" step="any" min="0" inputmode="decimal"><span class="addon after">% of direct cost</span></div><p class="err">Enter a valid number in range.</p></div>
+      <div class="field"><label for="overhead">Overheads / preliminaries</label><div class="input-wrap"><input type="number" id="overhead" data-key="overhead" value="10" step="any" min="0" inputmode="decimal"><span class="addon after">% of cost + contingency</span></div><p class="err">Enter a valid number in range.</p></div>
+      <div class="field"><label for="profitMode">Profit method</label><div class="input-wrap"><select id="profitMode" data-key="profitMode"><option value="markup" selected>Markup on cost</option><option value="margin">Target margin on price</option></select></div></div>
+      <div class="field"><label for="profit">Profit percentage</label><div class="input-wrap"><input type="number" id="profit" data-key="profit" value="15" step="any" min="0" inputmode="decimal"><span class="addon after">%</span></div><p class="err">Enter a valid number in range.</p></div>
+      <div class="field"><label for="discount">Discount to client</label><div class="input-wrap"><input type="number" id="discount" data-key="discount" value="0" step="any" min="0" max="100" inputmode="decimal"><span class="addon after">%</span></div><p class="err">Enter a valid number in range.</p></div>
+      <div class="field"><label for="tax">Tax / VAT</label><div class="input-wrap"><input type="number" id="tax" data-key="tax" value="0" step="any" min="0" inputmode="decimal"><span class="addon after">%</span></div><p class="hint">Default 0%.</p><p class="err">Enter a valid number in range.</p></div>
+    </div>
+  </div>
+</div>
+<div class="panel results" aria-live="polite">
+  <div class="panel-head"><h2>Results</h2></div>
+  <div class="panel-body">
+    <div class="kpis">
+      <div class="kpi primary"><div class="label">Total price to client</div><div class="value" id="k-total">&mdash;</div><div class="sub" id="k-total-sub"></div></div>
+      <div class="kpi"><div class="label">Price before tax</div><div class="value" id="k-price">&mdash;</div><div class="sub" id="k-price-sub"></div></div>
+      <div class="kpi"><div class="label">Profit</div><div class="value" id="k-profit">&mdash;</div><div class="sub" id="k-profit-sub"></div><span class="badge" id="k-profit-badge" hidden></span></div>
+      <div class="kpi"><div class="label">Direct cost</div><div class="value" id="k-direct">&mdash;</div><div class="sub" id="k-direct-sub"></div></div>
+    </div>
+    <div class="chart"><h3>Cost build-up to selling price</h3><div id="chart-bars"></div><div class="legend"><span><i style="background:#1e4a38"></i>Materials / cost</span><span><i style="background:#b86a32"></i>Labour / contingency</span><span><i style="background:#d9c3a3"></i>Subcontract / overhead</span><span><i style="background:#1f6b45"></i>Profit</span><span><i style="background:#a9c3b4"></i>Tax</span></div></div>
+    <table class="breakdown"><caption class="sr-only">Detailed breakdown</caption><tbody id="breakdown"></tbody></table>
+    <ul class="insights" id="insights"></ul>
+    <div class="actions">
+  <button type="button" class="btn small" id="share">Copy shareable link</button>
+  <button type="button" class="btn small secondary" id="copy-summary">Copy summary</button>
+  <button type="button" class="btn small secondary" id="csv">Export CSV</button>
+  <button type="button" class="btn small secondary" id="reset">Reset</button>
+</div><p class="toast" id="toast" role="status" aria-live="polite"></p>
+  </div>
+</div>
+</div>
+</form>
+</section>
+
+<section class="cta" aria-labelledby="cta-title"><div>
+  <p class="eyebrow" style="color:#e2b48a">Go deeper</p>
+  <h2 id="cta-title">Run the whole project, not just the estimate</h2>
+  <p>The Construction &amp; Interiors BOQ, Costing &amp; Project Control Toolkit is an Excel workbook for pricing BOQs, controlling variations, comparing supplier quotes and tracking billing, retention and forecast margin through to handover.</p>
+  <p>Use code <span class="code">LAUNCH25</span> for 25% off.</p>
+</div><div class="buy">
+  <a class="btn" href="https://rusticridge.gumroad.com/l/construction-boq-toolkit/LAUNCH25?utm_source=calculators&amp;utm_medium=web&amp;utm_campaign=construction-boq" rel="noopener">Get the Construction BOQ Toolkit &mdash; 25% off</a>
+  <p class="alt">Also available on <a href="https://payhip.com/b/Rc758" rel="noopener">Payhip</a> and the <a href="https://ko-fi.com/rusticridge/shop" rel="noopener">Ko-fi shop</a>.</p>
+</div></section>
+
+<section class="section prose"><h2>How BOQ markup, contingency and margin are calculated</h2>
+<div class="formula">Direct cost = &Sigma; Quantity &times; (Materials + Labour + Subcontract + Plant)</div>
+<div class="formula">Total cost = (Direct cost + Contingency) + Overheads</div>
+<div class="formula">Markup method: Price = Total cost &times; (1 + Markup %)</div>
+<div class="formula">Margin method: Price = Total cost &divide; (1 &minus; Margin %)</div>
+<div class="formula">Margin = Profit &divide; Price &nbsp;&nbsp;|&nbsp;&nbsp; Markup = Profit &divide; Cost &nbsp;&nbsp;|&nbsp;&nbsp; Margin = Markup &divide; (1 + Markup)</div>
+<h2>Markup vs margin conversion</h2>
+<table class="bench"><thead><tr><th>Markup on cost</th><th>Equivalent margin on price</th></tr></thead><tbody>
+<tr><td>10%</td><td>9.1%</td></tr>
+<tr><td>15%</td><td>13.0%</td></tr>
+<tr><td>20%</td><td>16.7%</td></tr>
+<tr><td>25%</td><td>20.0%</td></tr>
+<tr><td>33.3%</td><td>25.0%</td></tr>
+<tr><td>50%</td><td>33.3%</td></tr>
+</tbody></table>
+<p>Confusing markup with margin is a common cause of under-pricing: pricing for a "20% margin" using a 20% markup actually delivers only a 16.7% margin.</p></section>
+
+<section class="section"><h2>FAQ</h2>
+<details class="faq"><summary>What is the difference between markup and margin?</summary><p>Markup is profit as a percentage of cost: price = cost &times; (1 + markup). Margin is profit as a percentage of the selling price: price = cost &divide; (1 &minus; margin). A 25% markup equals a 20% margin.</p></details>
+<details class="faq"><summary>How is contingency applied in this BOQ calculator?</summary><p>Contingency is a percentage of direct cost. Overheads are then applied to direct cost plus contingency, and profit is applied to the total cost including contingency and overheads.</p></details>
+<details class="faq"><summary>What contingency percentage should I use?</summary><p>There is no universal figure. Contingency depends on design completeness, site conditions, price volatility and contract terms; early-stage estimates usually carry more than fully designed projects. Set it from your own risk review.</p></details>
+<details class="faq"><summary>How are unit costs built up?</summary><p>Each BOQ item has a quantity and per-unit costs for materials, labour, subcontract and plant. Unit cost = materials + labour + subcontract + plant, and the item amount = quantity &times; unit cost.</p></details>
+<details class="faq"><summary>Can I export the priced BOQ?</summary><p>Yes. Export CSV downloads every item with its unit cost, direct cost, and selling rate and amount (each item's share of the selling price before tax, allocated in proportion to direct cost), plus the summary build-up.</p></details>
+<details class="faq"><summary>Is tax or VAT included by default?</summary><p>No. Tax defaults to 0% so the calculator works globally; enter the rate that applies to your project if needed.</p></details>
+<details class="faq"><summary>Can I share a priced BOQ with a colleague?</summary><p>Yes. Copy shareable link encodes all items and percentages in the URL.</p></details>
+</section>
+</div></main>
+<section class="section"><div class="wrap"><h2>More free calculators</h2><div class="related"><a href="../saas-runway/">SaaS runway &amp; burn</a><a href="../str-roi/">STR cash-on-cash ROI</a><a href="../agency-retainer/">Agency retainer pricing</a><a href="../">All calculators</a></div></div></section>
+<footer class="site-footer"><div class="wrap">
+  <div class="cols">
+    <div><h3>Rustic Ridge</h3><p>Free, global calculators for founders, property investors, contractors and agencies. Calculations run entirely in your browser; nothing you type is sent anywhere.</p></div>
+    <div><h3>Calculators</h3><ul>
+      <li><a href="../saas-runway/">SaaS runway &amp; burn</a></li>
+      <li><a href="../str-roi/">Short-term rental ROI</a></li>
+      <li><a href="../construction-boq/">Construction BOQ markup</a></li>
+      <li><a href="../agency-retainer/">Agency retainer pricing</a></li>
+    </ul></div>
+    <div><h3>Full toolkits</h3><ul>
+      <li><a href="https://rusticridge.gumroad.com" rel="noopener">Gumroad store</a></li>
+      <li><a href="https://payhip.com/rusticridge" rel="noopener">Payhip store</a></li>
+      <li><a href="https://ko-fi.com/rusticridge/shop" rel="noopener">Ko-fi shop</a></li>
+    </ul></div>
+  </div>
+  <p class="disclaimer">Results are estimates for planning and education only and are not financial, tax, legal or investment advice. Benchmarks are general rules of thumb, not guarantees. Prices of the paid toolkits are in USD. &copy; 2026 Rustic Ridge.</p>
+</div></footer>
+<script src="../assets/common.js" defer></script>
+<script src="../assets/calculators.js" defer></script>
+</body>
+</html>
